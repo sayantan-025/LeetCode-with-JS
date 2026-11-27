@@ -126,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/sayantan-025/LeetCode-with-JS/tree/master/0485-max-consecutive-ones) |
 | [0682-baseball-game](https://github.com/sayantan-025/LeetCode-with-JS/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/sayantan-025/LeetCode-with-JS/tree/master/0704-binary-search) |
+| [0724-find-pivot-index](https://github.com/sayantan-025/LeetCode-with-JS/tree/master/0724-find-pivot-index) |
 | [0739-daily-temperatures](https://github.com/sayantan-025/LeetCode-with-JS/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/sayantan-025/LeetCode-with-JS/tree/master/0853-car-fleet) |
 | [0875-koko-eating-bananas](https://github.com/sayantan-025/LeetCode-with-JS/tree/master/0875-koko-eating-bananas) |
@@ -266,6 +267,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/sayantan-025/LeetCode-with-JS/tree/master/0238-product-of-array-except-self) |
+| [0724-find-pivot-index](https://github.com/sayantan-025/LeetCode-with-JS/tree/master/0724-find-pivot-index) |
 ## Monotonic Stack
 |  |
 | ------- |
