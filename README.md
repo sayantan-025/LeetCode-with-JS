@@ -132,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0853-car-fleet](https://github.com/sayantan-025/LeetCode-with-JS/tree/master/0853-car-fleet) |
 | [0875-koko-eating-bananas](https://github.com/sayantan-025/LeetCode-with-JS/tree/master/0875-koko-eating-bananas) |
 | [0912-sort-an-array](https://github.com/sayantan-025/LeetCode-with-JS/tree/master/0912-sort-an-array) |
+| [1004-max-consecutive-ones-iii](https://github.com/sayantan-025/LeetCode-with-JS/tree/master/1004-max-consecutive-ones-iii) |
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/sayantan-025/LeetCode-with-JS/tree/master/1275-find-winner-on-a-tic-tac-toe-game) |
 | [1929-concatenation-of-array](https://github.com/sayantan-025/LeetCode-with-JS/tree/master/1929-concatenation-of-array) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/sayantan-025/LeetCode-with-JS/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
@@ -209,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/sayantan-025/LeetCode-with-JS/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/sayantan-025/LeetCode-with-JS/tree/master/0875-koko-eating-bananas) |
 | [0981-time-based-key-value-store](https://github.com/sayantan-025/LeetCode-with-JS/tree/master/0981-time-based-key-value-store) |
+| [1004-max-consecutive-ones-iii](https://github.com/sayantan-025/LeetCode-with-JS/tree/master/1004-max-consecutive-ones-iii) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -270,6 +272,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/sayantan-025/LeetCode-with-JS/tree/master/0238-product-of-array-except-self) |
 | [0724-find-pivot-index](https://github.com/sayantan-025/LeetCode-with-JS/tree/master/0724-find-pivot-index) |
+| [1004-max-consecutive-ones-iii](https://github.com/sayantan-025/LeetCode-with-JS/tree/master/1004-max-consecutive-ones-iii) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -282,6 +285,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/sayantan-025/LeetCode-with-JS/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0424-longest-repeating-character-replacement](https://github.com/sayantan-025/LeetCode-with-JS/tree/master/0424-longest-repeating-character-replacement) |
 | [0567-permutation-in-string](https://github.com/sayantan-025/LeetCode-with-JS/tree/master/0567-permutation-in-string) |
+| [1004-max-consecutive-ones-iii](https://github.com/sayantan-025/LeetCode-with-JS/tree/master/1004-max-consecutive-ones-iii) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/sayantan-025/LeetCode-with-JS/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Simulation
 |  |
