@@ -127,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/sayantan-025/LeetCode-with-JS/tree/master/0485-max-consecutive-ones) |
 | [0682-baseball-game](https://github.com/sayantan-025/LeetCode-with-JS/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/sayantan-025/LeetCode-with-JS/tree/master/0704-binary-search) |
+| [0713-subarray-product-less-than-k](https://github.com/sayantan-025/LeetCode-with-JS/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/sayantan-025/LeetCode-with-JS/tree/master/0724-find-pivot-index) |
 | [0739-daily-temperatures](https://github.com/sayantan-025/LeetCode-with-JS/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/sayantan-025/LeetCode-with-JS/tree/master/0853-car-fleet) |
@@ -208,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/sayantan-025/LeetCode-with-JS/tree/master/0268-missing-number) |
 | [0374-guess-number-higher-or-lower](https://github.com/sayantan-025/LeetCode-with-JS/tree/master/0374-guess-number-higher-or-lower) |
 | [0704-binary-search](https://github.com/sayantan-025/LeetCode-with-JS/tree/master/0704-binary-search) |
+| [0713-subarray-product-less-than-k](https://github.com/sayantan-025/LeetCode-with-JS/tree/master/0713-subarray-product-less-than-k) |
 | [0875-koko-eating-bananas](https://github.com/sayantan-025/LeetCode-with-JS/tree/master/0875-koko-eating-bananas) |
 | [0981-time-based-key-value-store](https://github.com/sayantan-025/LeetCode-with-JS/tree/master/0981-time-based-key-value-store) |
 | [1004-max-consecutive-ones-iii](https://github.com/sayantan-025/LeetCode-with-JS/tree/master/1004-max-consecutive-ones-iii) |
@@ -271,6 +273,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/sayantan-025/LeetCode-with-JS/tree/master/0238-product-of-array-except-self) |
+| [0713-subarray-product-less-than-k](https://github.com/sayantan-025/LeetCode-with-JS/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/sayantan-025/LeetCode-with-JS/tree/master/0724-find-pivot-index) |
 | [1004-max-consecutive-ones-iii](https://github.com/sayantan-025/LeetCode-with-JS/tree/master/1004-max-consecutive-ones-iii) |
 ## Monotonic Stack
@@ -285,6 +288,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/sayantan-025/LeetCode-with-JS/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0424-longest-repeating-character-replacement](https://github.com/sayantan-025/LeetCode-with-JS/tree/master/0424-longest-repeating-character-replacement) |
 | [0567-permutation-in-string](https://github.com/sayantan-025/LeetCode-with-JS/tree/master/0567-permutation-in-string) |
+| [0713-subarray-product-less-than-k](https://github.com/sayantan-025/LeetCode-with-JS/tree/master/0713-subarray-product-less-than-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/sayantan-025/LeetCode-with-JS/tree/master/1004-max-consecutive-ones-iii) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/sayantan-025/LeetCode-with-JS/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Simulation
