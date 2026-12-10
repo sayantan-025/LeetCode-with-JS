@@ -7,11 +7,10 @@ var moveZeroes = function(nums) {
 
     for(let i = 0; i < nums.length; i++){
         if(nums[i] !== 0){
-            let temp = nums[n];
-            nums[n] = nums[i];
-            nums[i] = temp;
-            n++;
+           let temp = nums[i];
+           nums[i] = nums[n];
+           nums[n] = temp;
+           n++;
         }
     }
-    return nums;
 };
